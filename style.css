@@ -1,0 +1,98 @@
+body{
+    background: red;
+}
+
+.contenido{
+    background: green;
+    height: auto;
+    display: flex;
+}
+
+.info{
+    background: blue;
+    height: 450px;
+    width: 40%;
+    margin: 20px;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: red;
+    height: 100px;
+    width: 450px;
+    padding: 10px;
+}
+
+.logo{
+    background: rgb(12, 218, 81);
+    height: 90px;
+    width: 240px;
+    margin: 10px;
+}
+
+.logo img{
+    height: 80px;
+    width: 140px;
+    background-position: center;
+}
+
+.logo p{
+    position: relative;
+    bottom: 34px;
+    text-align: center;
+}
+
+nav{
+    background: black;
+}
+
+header ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: red;
+    margin: 10px;
+    height: 80px;
+    width: 380px;
+}
+
+header li{
+    display: flex;
+    align-items: center;
+    background: green;
+    height: 100%;
+    width: 100%;
+    list-style: none;
+}
+
+
+header a:hover{
+    background: linear-gradient(gray,black);
+    color: white;
+    height: 100%;
+    width: 100%;
+    text-decoration: none;
+    text-align: center;
+
+header a{
+    text-decoration: none;
+    color: black;
+    text-align: center;
+    margin: 4px;
+}
+
+.numero{
+    background: orange;
+    height: 200px;
+    margin: 10px;
+}
+
+.idioma{
+    background: black;
+    height: 90px;
+    margin: 10px;
+    width: 100px;
+}
+
