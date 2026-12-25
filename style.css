@@ -1,7 +1,6 @@
 body{
-    background: red;
+    background: linear-gradient(orange,green,orange)
 }
-
 .contenido{
     background: green;
     height: auto;
